@@ -16,7 +16,7 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "astro": "^7.4.7",
+    "astro": "^7.5.2",
     "http-cache-semantics": "file:vendor/http-cache-semantics",
     "marked": "^18.4.2",
     "pagefind": "^1.6.0"
